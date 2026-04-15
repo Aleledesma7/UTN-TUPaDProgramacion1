@@ -45,3 +45,5 @@ print(f"Total sin descuentos: {total_sin_descuento}")
 print(f"Total con descuentos: {total_con_descuento}")
 print(f"Ahorro total: {ahorro:.2f}")
 print(f"Promedio por productos: {promedio_por_producto:.2f}")
+
+# comentario para probar USO DE giu
